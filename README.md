@@ -6,7 +6,7 @@ Fabrikada yuvarlanan varillerden kaçıp pil toplayan küçük bir robotun oyunu
 
 ![Pil Peşinde](Belge/oyun.png)
 
-[ZekAI Abi](https://www.youtube.com/@ZekaiAbi) YouTube kanalındaki "Unity'de Kod Yazmadan Oyun Yaptım" videosunun projesi.
+[ZekAI Abi](https://www.youtube.com/@ZekaiAbi) YouTube kanalındaki ["Unity'de Kod Yazmadan Oyun Yaptım"](https://youtu.be/XMgFOdTqHn4) videosunun projesi.
 Videodaki promptlar: [28-pil-pesinde](https://github.com/ZekaiAbi/zekai-abi-promptlar/tree/main/28-pil-pesinde)
 
 ## Nasıl açarım?
